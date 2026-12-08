@@ -122,7 +122,7 @@ These are real jobs TimeTap users asked about. Cotlet lets ChatGPT, Claude or an
 
 #### Can ChatGPT or Claude help cut no-shows in TimeTap with reminders and a clear policy?
 
-Partly. TimeTap sends reminder emails and texts on its own once they are switched on in Settings. With Cotlet, your agent lists appointments in the next 3 days with no client confirmation and drafts a reminder for each. Nothing is sent until you say yes.
+Yes. TimeTap sends reminders on its own once they are switched on in Settings. With Cotlet, an automation checks every hour in the cloud for appointments in the next 3 days with no client confirmation and sends each client a reminder. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "List the TimeTap appointments in the next 3 days with no confirmation from the client and draft a reminder for each. Send nothing yet."
 
